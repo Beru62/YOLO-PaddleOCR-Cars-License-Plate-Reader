@@ -1,0 +1,8 @@
+ultralytics
+paddlepaddle
+paddleocr
+opencv-python
+PyYAML
+torch
+torchvision
+python-dotenv
